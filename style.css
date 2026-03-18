@@ -1,0 +1,230 @@
+/* Callum Portfolio Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff; /* Light blue background for sky theme */
+    color: #333;
+}
+.callum-image-border {
+    /* 1. Define the width of the frame */
+    border: 50px solid transparent; 
+
+    /* 2. Apply the frame graphic */
+    border-image-source: url('callum-frame-safe.png');
+
+    /* 3. Slice the image */
+    /* Based on the frame design, a slice of 100 to 150 pixels 
+       usually captures the corners and edges perfectly. */
+    border-image-slice: 260; 
+
+    /* 4. Ensure it stretches or repeats correctly */
+    border-image-repeat: round;
+
+    /* Optional: Ensure the image inside doesn't bleed out */
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+#hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to bottom, #87ceeb, #4682b4); /* Sky gradient */
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#hero h1 {
+    font-size: 3em;
+    margin: 0;
+}
+#hero h2 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Biography Section */
+#biography {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#biography h2 {
+    color: #4682b4; /* Dark blue for headings */
+    margin-top: 0;
+}
+#biography p {
+    line-height: 1.6;
+}
+
+/* Abilities Section */
+#abilities {
+    background-color: #e6f3ff; /* Light sky blue */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#abilities h2 {
+    color: #4682b4;
+    margin-top: 0;
+}
+.ability {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.ability h3 {
+    color: #2e5984; /* Darker blue */
+    margin-top: 0;
+}
+.ability p {
+    margin-bottom: 0;
+}
+
+/* Relationships Section */
+#relationships {
+    background-color: #fffacd; /* Light yellow for warmth */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#relationships h2 {
+    color: #4682b4;
+    margin-top: 0;
+}
+.relationship {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.relationship h3 {
+    color: #daa520; /* Golden color for relationships */
+    margin-top: 0;
+}
+.relationship p {
+    margin-bottom: 0;
+}
+
+/* Character Growth Section */
+#growth {
+    background-color: #f0f8ff; /* Light blue, similar to page background */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#growth h2 {
+    color: #4682b4;
+    margin-top: 0;
+}
+.growth-stage {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-left: 5px solid #87ceeb; /* Light blue accent */
+}
+.growth-stage h3 {
+    color: #4682b4;
+    margin-top: 0;
+}
+.growth-stage p {
+    margin-bottom: 0;
+}
+
+/* Gallery Section */
+#gallery {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+#gallery h2 {
+    color: #4682b4;
+    margin-top: 0;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+.gallery-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.gallery-image:hover {
+    transform: scale(1.05);
+}
+
+/* Quotes Section */
+#quotes {
+    background-color: #e6f3ff; /* Light sky blue */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#quotes h2 {
+    color: #4682b4;
+    margin-top: 0;
+}
+.quote {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-style: italic;
+    position: relative;
+    border-left: 5px solid #87ceeb;
+}
+.quote:before {
+    content: '"';
+    font-size: 2em;
+    color: #4682b4;
+    position: absolute;
+    top: 5px;
+    left: 10px;
+}
+.quote:after {
+    content: '"';
+    font-size: 2em;
+    color: #4682b4;
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #2e5984; /* Dark blue */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+footer p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+footer em {
+    font-style: italic;
+}
